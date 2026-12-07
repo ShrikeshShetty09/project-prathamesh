@@ -80,7 +80,7 @@ export function AboutClient() {
                 </span>
               </h1>
 
-              <p className="text-content-secondary text-base md:text-lg leading-relaxed">
+              <p className="text-content-secondary text-sm md:text-base leading-relaxed text-justify">
                 Established in 2019 by{" "}
                 <strong className="text-content font-semibold">
                   Mr. Chetan Sasane
@@ -88,20 +88,16 @@ export function AboutClient() {
                 , Cybas Agro Nutraceuticals was founded with a vision to take
                 India&apos;s traditional jaggery industry to new heights through
                 advanced manufacturing, innovation and quality-driven
-                production.
-              </p>
-
-              <p className="text-content-secondary text-sm md:text-base leading-relaxed">
-                Today, we are proud to be among India&apos;s largest jaggery
-                manufacturers, operating our own state-of-the-art manufacturing
-                facility in{" "}
+                production. Today, we are proud to be among India&apos;s largest
+                jaggery manufacturers, operating our own state-of-the-art
+                manufacturing facility in{" "}
                 <strong className="text-content font-semibold">
                   Patas, Pune, Maharashtra
                 </strong>
                 .
               </p>
 
-              <p className="text-content-secondary text-sm md:text-base leading-relaxed">
+              <p className="text-content-secondary text-sm md:text-base leading-relaxed text-justify">
                 Our manufacturing facility is specially designed with{" "}
                 <strong className="text-content font-semibold">
                   SS304 stainless steel infrastructure

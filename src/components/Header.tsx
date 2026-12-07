@@ -35,7 +35,7 @@ export function Header() {
             />
           </Link>
 
-          {/* Desktop Nav: Home, Categories (hover dropdown), About, Quality, Contact */}
+          {/* Desktop Nav: Home, Categories (hover dropdown), About, Contact */}
           <nav className="hidden md:flex items-center gap-0.5">
             <Link
               href="/"
@@ -99,7 +99,6 @@ export function Header() {
 
             {[
               { href: "/about", label: "About" },
-              { href: "/quality", label: "Quality" },
               { href: "/contact", label: "Contact" },
             ].map((item) => {
               const active = isActive(item.href);
@@ -200,7 +199,6 @@ export function Header() {
 
             {[
               { href: "/about", label: "About" },
-              { href: "/quality", label: "Quality" },
               { href: "/contact", label: "Contact" },
             ].map((item) => (
               <Link

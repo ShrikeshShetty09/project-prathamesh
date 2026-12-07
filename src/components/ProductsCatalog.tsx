@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
-import { Gift, MessageCircle, Search, X } from "lucide-react";
+import { Gift, MessageCircle, Package, Search, X } from "lucide-react";
 import { ProductCard } from "@/components/ProductCard";
 import {
   CATEGORIES,
@@ -56,7 +56,8 @@ export function ProductsCatalog() {
                   ? PRODUCTS.length
                   : getProductsByCategory(cat.slug).length;
               const isSelected = activeCategory === cat.slug;
-              const isComingSoon = cat.slug === "festive-gifting";
+              const isComingSoon =
+                cat.slug === "festive-gifting" || cat.slug === "combo-pack";
               return (
                 <button
                   key={cat.slug}
@@ -113,37 +114,47 @@ export function ProductsCatalog() {
               {activeCatInfo.name}:
             </span>{" "}
             {activeCatInfo.shortDesc}
-            {activeCategory !== "festive-gifting" && (
-              <>
-                {" "}
-                Showing {filteredProducts.length}{" "}
-                {filteredProducts.length === 1 ? "product" : "products"}.
-              </>
-            )}
+            {activeCategory !== "festive-gifting" &&
+              activeCategory !== "combo-pack" && (
+                <>
+                  {" "}
+                  Showing {filteredProducts.length}{" "}
+                  {filteredProducts.length === 1 ? "product" : "products"}.
+                </>
+              )}
           </p>
         )}
       </div>
 
-      {/* Festive Gifting Coming Soon View */}
-      {activeCategory === "festive-gifting" ? (
+      {/* Coming Soon View for Festive Gifting & Combo Pack */}
+      {activeCategory === "festive-gifting" ||
+      activeCategory === "combo-pack" ? (
         <div className="mt-10 rounded-3xl border-2 border-[rgb(var(--saffron))]/40 bg-gradient-to-br from-surface-elevated via-surface-secondary/50 to-surface-elevated p-10 md:p-16 text-center shadow-sm">
           <div className="w-16 h-16 mx-auto mb-5 rounded-2xl bg-surface-secondary border border-border flex items-center justify-center text-accent-dark">
-            <Gift className="w-8 h-8" />
+            {activeCategory === "combo-pack" ? (
+              <Package className="w-8 h-8" />
+            ) : (
+              <Gift className="w-8 h-8" />
+            )}
           </div>
           <span className="inline-block rounded-full bg-[rgb(var(--saffron))]/15 px-4 py-1 text-xs font-bold uppercase tracking-widest text-accent-dark mb-3">
-            Festive Gifting
+            {activeCategory === "combo-pack" ? "Combo Pack" : "Festive Gifting"}
           </span>
           <h2 className="font-serif text-3xl md:text-4xl font-semibold text-content">
             Coming Soon
           </h2>
           <p className="mt-3 max-w-lg mx-auto text-sm md:text-base text-content-secondary leading-relaxed">
-            Our curated Devamrut Festive Gifting hampers featuring natural
-            jaggery, flavoured granules, and instant premix gift boxes are
-            arriving soon. Need custom corporate or festive gift hampers now?
+            {activeCategory === "combo-pack"
+              ? "Our value Combo Packs bundling Devamrut jaggery powders, patented mixes, and instant tea & coffee premixes are arriving soon. Want to order a custom multi-pack bundle now?"
+              : "Our curated Devamrut Festive Gifting hampers featuring natural jaggery, flavoured granules, and instant premix gift boxes are arriving soon. Need custom corporate or festive gift hampers now?"}
           </p>
           <div className="mt-7 flex flex-wrap justify-center gap-4">
             <a
-              href={getWhatsAppEnquiryUrl("Festive Gifting Hampers Enquiry")}
+              href={getWhatsAppEnquiryUrl(
+                activeCategory === "combo-pack"
+                  ? "Combo Pack Enquiry"
+                  : "Festive Gifting Hampers Enquiry"
+              )}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-sm font-semibold text-white shadow-sm"

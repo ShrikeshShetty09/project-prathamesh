@@ -121,14 +121,6 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  href="/quality"
-                  className="text-sm text-content-tertiary hover:text-accent-dark transition-colors duration-300"
-                >
-                  Quality &amp; Packaging
-                </Link>
-              </li>
-              <li>
-                <Link
                   href="/contact"
                   className="text-sm text-content-tertiary hover:text-accent-dark transition-colors duration-300"
                 >

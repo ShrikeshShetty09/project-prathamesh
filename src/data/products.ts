@@ -5,6 +5,7 @@ export type CategorySlug =
   | "tea-premixes"
   | "coffee-premixes"
   | "sachet"
+  | "combo-pack"
   | "festive-gifting";
 
 export interface CategoryInfo {
@@ -53,7 +54,7 @@ export const CATEGORIES: CategoryInfo[] = [
     slug: "tea-premixes",
     name: "Tea Premixes",
     shortDesc:
-      "Aromatic instant jaggery tea blends including Basundi, Lemongrass, and Lemon Tea.",
+      "Aromatic instant jaggery tea blends including Basundi, Lemongrass, Lemon, and Chocolate Tea.",
   },
   {
     slug: "coffee-premixes",
@@ -66,6 +67,12 @@ export const CATEGORIES: CategoryInfo[] = [
     name: "Sachet",
     shortDesc:
       "Hygienic 5g and 10g single-serve travel and office sachets for everyday convenience.",
+  },
+  {
+    slug: "combo-pack",
+    name: "Combo Pack",
+    shortDesc:
+      "Value multi-pack combos of our pure jaggery and instant premix favourites — Coming Soon.",
   },
   {
     slug: "festive-gifting",
@@ -250,7 +257,11 @@ export const PRODUCTS: Product[] = [
     netWeight: "250 g",
     packFormat: "Hygienic Jar / Pack",
     origin: "Maharashtra, India",
-    images: ["/images/products/250g products/suji_halwa250g.jpg"],
+    images: [
+      "/images/products/250g products/suji_halwa_250g_thumb.jpg",
+      "/images/products/250g products/suji_halwa_250g_2.jpg",
+      "/images/products/250g products/suji_halwa250g.jpg",
+    ],
     summary:
       "Prepare classic, aromatic suji halwa in minutes with Devamrut's 250g instant mix—naturally sweetened with jaggery, enriched with protein and iron, and made with zero added sugar or preservatives.",
     highlights: [
@@ -584,6 +595,45 @@ export const PRODUCTS: Product[] = [
     featured: true,
   },
   {
+    slug: "basundi-tea-250g",
+    name: "Instant Jaggery Basundi Tea | 250 gm | Rich Traditional Flavour | Smooth, Aromatic & Comforting | A Taste of Maharashtra in Every Cup",
+    subtitle:
+      "Traditional basundi flavor in a quick, ready-to-make jaggery tea premix",
+    category: "tea-premixes",
+    categoryLabel: "Tea Premixes",
+    netWeight: "250 g",
+    packFormat: "Sealed Premix Jar",
+    origin: "Maharashtra, India",
+    images: ["/images/products/250g products/basundi_tea_250g.jpg"],
+    summary:
+      "An aromatic instant tea premix inspired by classic Maharashtrian Basundi in a compact 250g jar, naturally sweetened with jaggery for a creamy, comforting cup at home, office, or while travelling.",
+    highlights: [
+      {
+        title: "Rich Basundi-Inspired Flavour",
+        detail:
+          "Captures the indulgent, nostalgic taste of traditional Maharashtra Basundi paired with wholesome jaggery sweetness.",
+      },
+      {
+        title: "Smooth & Aromatic Blend",
+        detail:
+          "Balanced instant formulation crafted for tea lovers seeking traditional depth without lengthy brewing.",
+      },
+      {
+        title: "Effortless Preparation",
+        detail:
+          "Prepare a warm, comforting cup within moments at home, in the office pantry, or on the move.",
+      },
+      {
+        title: "250g Everyday Pack",
+        detail:
+          "Handy compact jar suited for daily morning and evening servings as well as travel.",
+      },
+    ],
+    preparation:
+      "Add premix to hot water, stir well until dissolved, and serve warm.",
+    featured: false,
+  },
+  {
     slug: "lemon-grass-500",
     name: "Jaggery Lemongrass Tea | 500gm | A Royal Blend of Jaggery & Aromatic Lemongrass | Naturally Sweet & Refreshingly Citrusy | Fragrant, Smooth & Invigorating | Begin Your Day with a Refreshing Royal Tea Experience",
     subtitle: "Fragrant lemongrass infusion balanced with natural sugarcane jaggery",
@@ -702,6 +752,82 @@ export const PRODUCTS: Product[] = [
     featured: false,
   },
   {
+    slug: "lemon-tea-250g",
+    name: "Instant Jaggery Lemon Tea | 250gm | Refreshing, Naturally Sweet & Zesty | Begin Your Day with a Refreshing Royal Tea Experience",
+    subtitle: "Light, zesty citrus tea sweetened naturally with jaggery",
+    category: "tea-premixes",
+    categoryLabel: "Tea Premixes",
+    netWeight: "250 g",
+    packFormat: "Sealed Premix Jar",
+    origin: "Maharashtra, India",
+    images: ["/images/products/250g products/lemon_tea_250g.jpg"],
+    summary:
+      "A crisp, zesty instant lemon tea sweetened with natural jaggery in a handy 250g jar—easy to prepare in seconds for refreshing everyday hydration and tea breaks.",
+    highlights: [
+      {
+        title: "Refreshing Jaggery & Lemon Fusion",
+        detail:
+          "Balances the bright tang of lemon with the warm, unrefined sweetness of jaggery.",
+      },
+      {
+        title: "Smooth & Aromatic Profile",
+        detail:
+          "Light on the palate and pleasantly aromatic for any time of day.",
+      },
+      {
+        title: "Quick Instant Preparation",
+        detail:
+          "Designed for fast, fuss-free brewing at home, workspaces, or travel.",
+      },
+      {
+        title: "250g Compact Packaging",
+        detail:
+          "Ideal everyday jar size for regular household consumption and personal use.",
+      },
+    ],
+    preparation:
+      "Mix with hot or chilled water as preferred, stir well, and serve.",
+    featured: false,
+  },
+  {
+    slug: "jaggery-chocolate-tea",
+    name: "Instant Jaggery Chocolate Tea | Smooth, Aromatic & Comforting | Rich Chocolate & Natural Jaggery Blend",
+    subtitle: "Comforting instant jaggery tea blended with rich chocolate flavour",
+    category: "tea-premixes",
+    categoryLabel: "Tea Premixes",
+    netWeight: "Standard Jar Pack",
+    packFormat: "Sealed Premix Jar",
+    origin: "Maharashtra, India",
+    images: ["/images/products/jaggery-chocolate-tea.jpg"],
+    summary:
+      "An indulgent instant tea premix blending natural sugarcane jaggery with rich chocolate flavour for a warm, smooth cup ready in moments without refined white sugar.",
+    highlights: [
+      {
+        title: "Natural Jaggery & Chocolate Fusion",
+        detail:
+          "Combines mellow, unrefined sugarcane jaggery sweetness with rich cocoa notes in every sip.",
+      },
+      {
+        title: "Zero Refined White Sugar",
+        detail:
+          "Naturally sweetened with jaggery powder instead of refined sugar.",
+      },
+      {
+        title: "Smooth & Aromatic Instant Blend",
+        detail:
+          "Balanced instant formulation crafted for rich aroma and a comforting café-style tea experience at home.",
+      },
+      {
+        title: "Quick Everyday Preparation",
+        detail:
+          "Ready in seconds—just stir into hot water or warm milk for office breaks, travel, or evening refreshment.",
+      },
+    ],
+    preparation:
+      "Add the required spoonful to hot water or warm milk, stir well until dissolved, and enjoy fresh.",
+    featured: false,
+  },
+  {
     slug: "cold-coffee-450g",
     name: "Instant Jaggery Cold Coffee | 500g | No Refined Sugar | Just Add cold milk and Ice Cubes | Rich Aroma & Smooth Taste | Easy to Brew at Home",
     subtitle: "Smooth, creamy jaggery cold coffee ready in seconds",
@@ -748,7 +874,11 @@ export const PRODUCTS: Product[] = [
     netWeight: "250 g",
     packFormat: "Sealed Premix Jar",
     origin: "Maharashtra, India",
-    images: ["/images/products/250g products/cold_coffee_250g.jpg"],
+    images: [
+      "/images/products/250g products/cold_coffee_250g_thumb.jpg",
+      "/images/products/250g products/cold_coffee_250g_2.jpg",
+      "/images/products/250g products/cold_coffee_250g.jpg",
+    ],
     summary:
       "Enjoy cafe-style chilled coffee with zero refined sugar in a handy 250g jar—sweetened naturally with jaggery so you simply blend with cold milk and ice cubes for a rich, velvety cold coffee.",
     highlights: [
@@ -814,6 +944,42 @@ export const PRODUCTS: Product[] = [
         title: "500g Household Pack",
         detail:
           "Convenient pack size for daily coffee lovers and guest hospitality.",
+      },
+    ],
+    preparation: "Add premix to hot milk, stir well, and enjoy immediately.",
+    featured: false,
+  },
+  {
+    slug: "hot-coffee-250g",
+    name: "Instant Jaggery Hot Coffee | 250g | No Refined Sugar | Just Add Hot milk | Rich Aroma & Smooth Taste | Easy to Brew at Home",
+    subtitle: "Strong, comforting jaggery hot coffee for daily energy",
+    category: "coffee-premixes",
+    categoryLabel: "Coffee Premixes",
+    netWeight: "250 g",
+    packFormat: "Sealed Premix Jar",
+    origin: "Maharashtra, India",
+    images: ["/images/products/250g products/hot_coffee_250g.jpg"],
+    summary:
+      "A rich, aromatic instant hot coffee premix sweetened with pure jaggery instead of refined sugar in a convenient 250g jar—just stir into hot milk for a warm, satisfying cup anytime.",
+    highlights: [
+      {
+        title: "Zero Refined Sugar Added",
+        detail:
+          "Crafted with jaggery sweetness so you can enjoy daily coffee with a more natural sweetener.",
+      },
+      {
+        title: "Just Add Hot Milk",
+        detail:
+          "Dissolves quickly in steaming milk for busy mornings, study sessions, and evening breaks.",
+      },
+      {
+        title: "Inviting Aroma & Smooth Finish",
+        detail: "Balanced roast profile with warm, smooth jaggery notes.",
+      },
+      {
+        title: "250g Compact Pack",
+        detail:
+          "Convenient jar size for daily coffee lovers, desks, and personal travel.",
       },
     ],
     preparation: "Add premix to hot milk, stir well, and enjoy immediately.",

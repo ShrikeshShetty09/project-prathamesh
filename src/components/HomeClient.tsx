@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ArrowRight, CheckCircle2, Gift, MessageCircle } from "lucide-react";
+import { ArrowRight, CheckCircle2, Gift, MessageCircle, Package } from "lucide-react";
 import { ProductCard } from "@/components/ProductCard";
 import { ProcessSection } from "@/components/sections/ProcessSection";
 import { StorySection } from "@/components/sections/StorySection";
@@ -23,7 +23,7 @@ const VIDEO_FEATURED_ITEMS = [
   { label: "Dicoccum Wheat Daliya / Lapsi Mix", href: "/products/instant-daliya/" },
   { label: "Dicoccum Wheat Kheer Mix", href: "/products/instant-kheer-500g/" },
   { label: "Natural Jaggery Powder", href: "/products/jaggery-powder-jar-500/" },
-  { label: "Basundi, Lemongrass & Lemon Tea", href: "/products?category=tea-premixes" },
+  { label: "Basundi, Lemongrass, Lemon & Chocolate Tea", href: "/products?category=tea-premixes" },
   { label: "Hot & Cold Jaggery Coffee", href: "/products?category=coffee-premixes" },
   { label: "5g & 10g Travel Sachets", href: "/products?category=sachet" },
 ];
@@ -46,12 +46,12 @@ const RANGE_ITEMS = [
     title: "Tea Premixes",
     slug: "tea-premixes",
     image: "/images/products/basundi-tea-450g.jpg",
-    description: "Instant basundi, lemongrass & lemon jaggery tea",
+    description: "Instant basundi, lemongrass, lemon & chocolate jaggery tea",
   },
   {
     title: "Coffee Premixes",
     slug: "coffee-premixes",
-    image: "/images/products/cold-coffee-450g.jpg",
+    image: "/images/products/250g products/cold_coffee_250g_thumb.jpg",
     description: "Hot & cold jaggery coffee blends",
   },
   {
@@ -59,6 +59,12 @@ const RANGE_ITEMS = [
     slug: "sachet",
     image: "/images/products/sugar-free-sachet-5.png",
     description: "Single-serve 5g & 10g travel sachets",
+  },
+  {
+    title: "Combo Pack",
+    slug: "combo-pack",
+    image: null as string | null,
+    description: "Value multi-pack premix & jaggery bundles — Coming Soon",
   },
   {
     title: "Festive Gifting",
@@ -258,7 +264,7 @@ export function HomeClient() {
             </p>
           </motion.div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 sm:gap-5">
+          <div className="flex flex-wrap justify-center gap-4 sm:gap-5">
             {RANGE_ITEMS.map((item, idx) => (
               <motion.div
                 key={item.slug}
@@ -266,6 +272,7 @@ export function HomeClient() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.15 }}
                 transition={{ duration: 0.5, delay: 0.06 * idx }}
+                className="w-[calc(50%-0.5rem)] sm:w-[calc(33.333%-0.85rem)] lg:w-[calc(25%-0.95rem)]"
               >
                 <Link
                   href={`/products?category=${item.slug}`}
@@ -281,7 +288,11 @@ export function HomeClient() {
                       />
                     ) : (
                       <div className="flex flex-col items-center justify-center text-accent-dark gap-2">
-                        <Gift className="w-10 h-10" />
+                        {item.slug === "combo-pack" ? (
+                          <Package className="w-10 h-10" />
+                        ) : (
+                          <Gift className="w-10 h-10" />
+                        )}
                         <span className="rounded-full bg-surface-secondary px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider">
                           Coming Soon
                         </span>

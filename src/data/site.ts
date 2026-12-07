@@ -11,7 +11,7 @@ export const SITE = {
   email: "hello@devamrut.in",
   emailHref: "mailto:hello@devamrut.in",
   origin: "Maharashtra, India",
-  hours: "Monday – Saturday, 9:00 AM – 7:00 PM IST",
+  hours: "Monday – Saturday, 10:00 AM – 6:30 PM IST",
   logo: "/images/devamrut-logo.png",
 };
 
@@ -26,7 +26,6 @@ export const NAV_LINKS = [
   { label: "Home", href: "/" },
   { label: "Products", href: "/products" },
   { label: "About Us", href: "/about" },
-  { label: "Quality & Packaging", href: "/quality" },
   { label: "Contact", href: "/contact" },
 ];
 
