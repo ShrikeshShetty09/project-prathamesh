@@ -1,0 +1,159 @@
+import type { Metadata } from "next";
+import { Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+import { SITE, getWhatsAppEnquiryUrl } from "@/data/site";
+
+export const metadata: Metadata = {
+  title: "Contact",
+  description:
+    "Contact Devamrut directly — Phone (+91 95033 01177), WhatsApp Chat, Email (hello@devamrut.in), location, and business hours.",
+};
+
+export default function ContactPage() {
+  return (
+    <div className="pt-24 pb-20">
+      <section className="section-container">
+        <div className="text-center max-w-2xl mx-auto mb-12 md:mb-16">
+          <span className="text-label mb-3 block">Get In Touch</span>
+          <h1 className="heading-xl mb-4 text-[rgb(var(--saffron-dark))]">
+            We&apos;d Love to Hear From You
+          </h1>
+          <p className="text-content-secondary text-base md:text-lg leading-relaxed">
+            Questions about our jaggery range, retail packs, or bulk enquiries —
+            reach our team directly through the details below.
+          </p>
+        </div>
+
+        {/* Non-duplicated Contact Details Layout (No Form) */}
+        <div className="grid gap-6 lg:gap-8 lg:grid-cols-12 items-stretch max-w-5xl mx-auto">
+          {/* Left Saffron Card: Brand, Location & Support Hours */}
+          <aside
+            className="lg:col-span-5 relative overflow-hidden rounded-[28px] p-8 md:p-10 text-white flex flex-col justify-between"
+            style={{
+              background:
+                "linear-gradient(155deg, rgb(var(--accent-dark)) 0%, rgb(var(--saffron-dark)) 100%)",
+            }}
+          >
+            <div className="pointer-events-none absolute -top-16 -right-16 h-56 w-56 rounded-full bg-white/10 blur-2xl" />
+            <div className="pointer-events-none absolute -bottom-20 -left-10 h-56 w-56 rounded-full bg-white/10 blur-2xl" />
+
+            <div className="relative z-10">
+              <span className="inline-flex items-center gap-2 rounded-full bg-white/15 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.16em]">
+                Let&apos;s Talk
+              </span>
+              <h2 className="mt-6 font-serif text-3xl md:text-[36px] leading-[1.15] font-medium">
+                Let&apos;s start a
+                <br />
+                conversation
+              </h2>
+              <p className="mt-4 text-sm md:text-[15px] leading-relaxed text-white/85">
+                We usually reply within 24 hours. Connect with us directly for
+                product details, dealership, or bulk supply enquiries.
+              </p>
+            </div>
+
+            <div className="relative z-10 mt-8 space-y-4 border-t border-white/20 pt-6">
+              <div className="flex items-start gap-3.5">
+                <MapPin className="w-5 h-5 shrink-0 mt-0.5 text-white/90" />
+                <div>
+                  <p className="text-[11px] uppercase tracking-[0.14em] text-white/70">
+                    Origin &amp; Brand
+                  </p>
+                  <p className="text-sm font-medium text-white">
+                    {SITE.legalName} • {SITE.origin}
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-3.5">
+                <Clock className="w-5 h-5 shrink-0 mt-0.5 text-white/90" />
+                <div>
+                  <p className="text-[11px] uppercase tracking-[0.14em] text-white/70">
+                    Support Hours
+                  </p>
+                  <p className="text-sm font-medium text-white">{SITE.hours}</p>
+                </div>
+              </div>
+            </div>
+          </aside>
+
+          {/* Right Panel: Unique Direct Channels (Each displayed once) */}
+          <div className="lg:col-span-7 flex flex-col justify-between gap-4">
+            <a
+              href={SITE.phoneHref}
+              className="group flex items-center justify-between gap-4 rounded-[24px] border border-border/80 bg-surface-elevated p-6 md:p-7 shadow-xs transition-all duration-300 hover:border-accent hover:shadow-md"
+            >
+              <div className="flex items-center gap-4">
+                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-surface-secondary text-accent-dark transition-transform duration-300 group-hover:scale-105">
+                  <Phone className="w-5 h-5" />
+                </span>
+                <div>
+                  <p className="text-xs font-semibold uppercase tracking-wider text-content-tertiary">
+                    Call Us
+                  </p>
+                  <p className="mt-0.5 text-lg font-bold text-content">
+                    {SITE.phoneDisplay}
+                  </p>
+                </div>
+              </div>
+              <span className="rounded-full border border-border-secondary px-4 py-2 text-xs font-semibold text-content group-hover:bg-surface-secondary">
+                Call Now →
+              </span>
+            </a>
+
+            <a
+              href={SITE.emailHref}
+              className="group flex items-center justify-between gap-4 rounded-[24px] border border-border/80 bg-surface-elevated p-6 md:p-7 shadow-xs transition-all duration-300 hover:border-accent hover:shadow-md"
+            >
+              <div className="flex items-center gap-4 min-w-0">
+                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-surface-secondary text-accent-dark transition-transform duration-300 group-hover:scale-105">
+                  <Mail className="w-5 h-5" />
+                </span>
+                <div className="min-w-0">
+                  <p className="text-xs font-semibold uppercase tracking-wider text-content-tertiary">
+                    Email Us
+                  </p>
+                  <p className="mt-0.5 text-lg font-bold text-content truncate">
+                    {SITE.email}
+                  </p>
+                </div>
+              </div>
+              <span className="shrink-0 rounded-full border border-border-secondary px-4 py-2 text-xs font-semibold text-content group-hover:bg-surface-secondary">
+                Send Email →
+              </span>
+            </a>
+
+            <a
+              href={getWhatsAppEnquiryUrl()}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group flex items-center justify-between gap-4 rounded-[24px] border-2 border-[#25D366]/35 bg-[#25D366]/5 p-6 md:p-7 shadow-xs transition-all duration-300 hover:border-[#25D366] hover:shadow-md"
+            >
+              <div className="flex items-center gap-4">
+                <span
+                  className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl text-white transition-transform duration-300 group-hover:scale-105"
+                  style={{ background: "#25D366" }}
+                >
+                  <MessageCircle className="w-5 h-5" />
+                </span>
+                <div>
+                  <p className="text-xs font-semibold uppercase tracking-wider text-content-tertiary">
+                    WhatsApp
+                  </p>
+                  <p className="mt-0.5 text-lg font-bold text-content">
+                    Chat directly with our team
+                  </p>
+                </div>
+              </div>
+              <span
+                className="shrink-0 rounded-full px-4 py-2 text-xs font-semibold text-white"
+                style={{ background: "#25D366" }}
+              >
+                Open Chat →
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}
