@@ -84,6 +84,245 @@ export const CATEGORIES: CategoryInfo[] = [
 
 export const PRODUCTS: Product[] = [
   {
+    slug: "instant-suji",
+    name: "Instant Suji Halwa Mix with Jaggery, 500g, No Added Sugar, No Preservatives",
+    subtitle: "Traditional Indian suji halwa mix naturally sweetened with jaggery",
+    category: "patented-products",
+    categoryLabel: "Patented Products",
+    netWeight: "500 g",
+    packFormat: "Hygienic Jar / Pack",
+    origin: "Maharashtra, India",
+    images: [
+      "/images/products/instant-suji.jpg",
+      "/images/products/500g products/suji_halwa500g.jpg",
+    ],
+    summary:
+      "Prepare classic, aromatic suji halwa in minutes with Devamrut's 500g instant mix—naturally sweetened with jaggery, enriched with protein and iron, and made with zero added sugar or preservatives.",
+    highlights: [
+      {
+        title: "Classic Suji Halwa Convenience",
+        detail:
+          "Brings traditional homemade halwa flavour to your table with minimal prep time.",
+      },
+      {
+        title: "Rich in Protein & Iron",
+        detail:
+          "Wholesome ingredients provide nourishing warmth for family desserts and festive occasions.",
+      },
+      {
+        title: "No Added Sugar or Preservatives",
+        detail:
+          "Prepared with 100% natural ingredients and jaggery sweetness without artificial preservatives.",
+      },
+      {
+        title: "Authentic Spice & Jaggery Blend",
+        detail:
+          "Balanced aromatic spices complement rich jaggery flavour in every 500g pack.",
+      },
+    ],
+    featured: true,
+  },
+  {
+    slug: "instant-suji-250g",
+    name: "Instant Suji Halwa Mix with Jaggery, 250g, No Added Sugar, No Preservatives",
+    subtitle: "Traditional Indian suji halwa mix naturally sweetened with jaggery",
+    category: "patented-products",
+    categoryLabel: "Patented Products",
+    netWeight: "250 g",
+    packFormat: "Hygienic Jar / Pack",
+    origin: "Maharashtra, India",
+    images: [
+      "/images/products/250g products/suji_halwa_250g_thumb.jpg",
+      "/images/products/250g products/suji_halwa_250g_2.jpg",
+      "/images/products/250g products/suji_halwa250g.jpg",
+    ],
+    summary:
+      "Prepare classic, aromatic suji halwa in minutes with Devamrut's 250g instant mix—naturally sweetened with jaggery, enriched with protein and iron, and made with zero added sugar or preservatives.",
+    highlights: [
+      {
+        title: "Classic Suji Halwa Convenience",
+        detail:
+          "Brings traditional homemade halwa flavour to your table with minimal prep time.",
+      },
+      {
+        title: "Rich in Protein & Iron",
+        detail:
+          "Wholesome ingredients provide nourishing warmth for family desserts and festive occasions.",
+      },
+      {
+        title: "No Added Sugar or Preservatives",
+        detail:
+          "Prepared with 100% natural ingredients and jaggery sweetness without artificial preservatives.",
+      },
+      {
+        title: "Authentic Spice & Jaggery Blend",
+        detail:
+          "Balanced aromatic spices complement rich jaggery flavour in every 250g pack.",
+      },
+    ],
+    featured: false,
+  },
+  {
+    slug: "instant-daliya",
+    name: "Instant Daliya with Jaggery, 500g, High Protein, No Added Sugar or Preservatives",
+    subtitle: "High-protein cracked wheat & jaggery instant breakfast mix",
+    category: "patented-products",
+    categoryLabel: "Patented Products",
+    netWeight: "500 g",
+    packFormat: "Hygienic Jar / Pack",
+    origin: "IN / Maharashtra, India",
+    images: [
+      "/images/products/instant-daliya.jpg",
+      "/images/products/500g products/diccocum_wheat_500g.jpg",
+    ],
+    summary:
+      "A high-protein, fiber-rich Instant Daliya mix crafted with cracked wheat and pure jaggery—ready to cook in minutes with zero refined sugar and zero preservatives.",
+    highlights: [
+      {
+        title: "High Protein & Dietary Fiber",
+        detail:
+          "Combines wholesome cracked wheat (daliya) with nutrient-dense jaggery for sustained morning fullness.",
+      },
+      {
+        title: "Preservative-Free & No Added Sugar",
+        detail:
+          "Made cleanly without synthetic preservatives or refined white sugar.",
+      },
+      {
+        title: "Ready-to-Cook Convenience",
+        detail:
+          "Ideal for busy weekdays when you want a warm, nourishing meal in minutes.",
+      },
+      {
+        title: "Authentic Traditional Flavour",
+        detail:
+          "Enjoy as a comforting breakfast porridge or light wholesome evening bowl.",
+      },
+    ],
+    featured: true,
+  },
+  {
+    slug: "instant-daliya-250g",
+    name: "Instant Daliya with Jaggery, 250g, High Protein, No Added Sugar or Preservatives",
+    subtitle: "High-protein cracked wheat & jaggery instant breakfast mix",
+    category: "patented-products",
+    categoryLabel: "Patented Products",
+    netWeight: "250 g",
+    packFormat: "Hygienic Jar / Pack",
+    origin: "IN / Maharashtra, India",
+    images: [
+      "/images/products/250g products/diccocum_wheat_250g_thumb.jpg",
+      "/images/products/250g products/diccocum_wheat_250g.jpg",
+    ],
+    summary:
+      "A high-protein, fiber-rich Instant Daliya mix crafted with cracked wheat and pure jaggery—ready to cook in minutes in a handy 250g pack with zero refined sugar and zero preservatives.",
+    highlights: [
+      {
+        title: "High Protein & Dietary Fiber",
+        detail:
+          "Combines wholesome cracked wheat (daliya) with nutrient-dense jaggery for sustained morning fullness.",
+      },
+      {
+        title: "Preservative-Free & No Added Sugar",
+        detail:
+          "Made cleanly without synthetic preservatives or refined white sugar.",
+      },
+      {
+        title: "Ready-to-Cook Convenience",
+        detail:
+          "Ideal for busy weekdays when you want a warm, nourishing meal in minutes.",
+      },
+      {
+        title: "Authentic Traditional Flavour",
+        detail:
+          "Enjoy as a comforting breakfast porridge or light wholesome evening bowl.",
+      },
+    ],
+    featured: false,
+  },
+  {
+    slug: "instant-kheer-500g",
+    name: "Instant Jaggery Kheer Mix by Devamrut | No Sugar Added - Healthy & Tastey | 500 Gram",
+    subtitle: "Creamy emmer-wheat jaggery kheer ready in 5–7 minutes",
+    category: "patented-products",
+    categoryLabel: "Patented Products",
+    netWeight: "500 g",
+    packFormat: "Hygienic Jar / Pack",
+    origin: "Maharashtra, India",
+    images: [
+      "/images/products/instant-kheer-500g.jpg",
+      "/images/products/500g products/kheer500g.jpg",
+    ],
+    summary:
+      "Traditional creamy kheer made effortless—crafted with emmer wheat, milk powder, cardamom (elaichi), and pure jaggery. Simply add boiling water and steam for 5–7 minutes.",
+    highlights: [
+      {
+        title: "Quick 5–7 Minute Preparation",
+        detail:
+          "Simply add 300–350 ml boiling water, cover, and steam for 5–7 minutes—no grain soaking required.",
+      },
+      {
+        title: "Wholesome Emmer Wheat Nutrition",
+        detail:
+          "Provides balanced protein, carbohydrates, and nutrients from emmer wheat, milk powder, and jaggery.",
+      },
+      {
+        title: "Traditional Elaichi Flavouring",
+        detail:
+          "Fragrant cardamom base that can be customized with ghee, roasted nuts, and dried fruits.",
+      },
+      {
+        title: "Naturally Sweetened Dessert",
+        detail:
+          "Sweetened exclusively with jaggery instead of refined white sugar.",
+      },
+    ],
+    preparation:
+      "Add 300–350 ml of boiling water, cover, and let steam for 5–7 minutes. Garnish with ghee or dry fruits if desired.",
+    featured: true,
+  },
+  {
+    slug: "instant-kheer-250g",
+    name: "Instant Jaggery Kheer Mix by Devamrut | No Sugar Added - Healthy & Tastey | 250 Gram",
+    subtitle: "Creamy emmer-wheat jaggery kheer ready in 5–7 minutes",
+    category: "patented-products",
+    categoryLabel: "Patented Products",
+    netWeight: "250 g",
+    packFormat: "Hygienic Jar / Pack",
+    origin: "Maharashtra, India",
+    images: [
+      "/images/products/250g products/kheer_250g_thumb.jpg",
+      "/images/products/250g products/kheer_250g.jpg",
+    ],
+    summary:
+      "Traditional creamy kheer made effortless in a 250g pack—crafted with emmer wheat, milk powder, cardamom (elaichi), and pure jaggery. Simply add boiling water and steam for 5–7 minutes.",
+    highlights: [
+      {
+        title: "Quick 5–7 Minute Preparation",
+        detail:
+          "Simply add boiling water, cover, and steam for 5–7 minutes—no grain soaking required.",
+      },
+      {
+        title: "Wholesome Emmer Wheat Nutrition",
+        detail:
+          "Provides balanced protein, carbohydrates, and nutrients from emmer wheat, milk powder, and jaggery.",
+      },
+      {
+        title: "Traditional Elaichi Flavouring",
+        detail:
+          "Fragrant cardamom base that can be customized with ghee, roasted nuts, and dried fruits.",
+      },
+      {
+        title: "Naturally Sweetened Dessert",
+        detail:
+          "Sweetened exclusively with jaggery instead of refined white sugar.",
+      },
+    ],
+    preparation:
+      "Add boiling water, cover, and let steam for 5–7 minutes. Garnish with ghee or dry fruits if desired.",
+    featured: false,
+  },
+  {
     slug: "j-vital-health-drink-425g",
     name: "JVITAL– India’s 1st Patented Jaggery-Based Delicious Energy Drink | Rich in Iron, Protein, Fiber, Minerals | Suitable for All Age Groups | Lab Tested | 425 g",
     subtitle: "Balanced nutrition & sustained energy for the whole family",
@@ -127,240 +366,6 @@ export const PRODUCTS: Product[] = [
     preparation:
       "Mix well with warm milk or water, stir thoroughly, and enjoy anytime.",
     featured: true,
-  },
-  {
-    slug: "instant-suji",
-    name: "Instant Suji Halwa Mix with Jaggery, 500g, No Added Sugar, No Preservatives",
-    subtitle: "Traditional Indian suji halwa mix naturally sweetened with jaggery",
-    category: "patented-products",
-    categoryLabel: "Patented Products",
-    netWeight: "500 g",
-    packFormat: "Hygienic Jar / Pack",
-    origin: "Maharashtra, India",
-    images: [
-      "/images/products/instant-suji.jpg",
-      "/images/products/500g products/suji_halwa500g.jpg",
-    ],
-    summary:
-      "Prepare classic, aromatic suji halwa in minutes with Devamrut's 500g instant mix—naturally sweetened with jaggery, enriched with protein and iron, and made with zero added sugar or preservatives.",
-    highlights: [
-      {
-        title: "Classic Suji Halwa Convenience",
-        detail:
-          "Brings traditional homemade halwa flavour to your table with minimal prep time.",
-      },
-      {
-        title: "Rich in Protein & Iron",
-        detail:
-          "Wholesome ingredients provide nourishing warmth for family desserts and festive occasions.",
-      },
-      {
-        title: "No Added Sugar or Preservatives",
-        detail:
-          "Prepared with 100% natural ingredients and jaggery sweetness without artificial preservatives.",
-      },
-      {
-        title: "Authentic Spice & Jaggery Blend",
-        detail:
-          "Balanced aromatic spices complement rich jaggery flavour in every 500g pack.",
-      },
-    ],
-    featured: true,
-  },
-  {
-    slug: "instant-daliya",
-    name: "Instant Daliya with Jaggery, 500g, High Protein, No Added Sugar or Preservatives",
-    subtitle: "High-protein cracked wheat & jaggery instant breakfast mix",
-    category: "patented-products",
-    categoryLabel: "Patented Products",
-    netWeight: "500 g",
-    packFormat: "Hygienic Jar / Pack",
-    origin: "IN / Maharashtra, India",
-    images: [
-      "/images/products/instant-daliya.jpg",
-      "/images/products/500g products/diccocum_wheat_500g.jpg",
-    ],
-    summary:
-      "A high-protein, fiber-rich Instant Daliya mix crafted with cracked wheat and pure jaggery—ready to cook in minutes with zero refined sugar and zero preservatives.",
-    highlights: [
-      {
-        title: "High Protein & Dietary Fiber",
-        detail:
-          "Combines wholesome cracked wheat (daliya) with nutrient-dense jaggery for sustained morning fullness.",
-      },
-      {
-        title: "Preservative-Free & No Added Sugar",
-        detail:
-          "Made cleanly without synthetic preservatives or refined white sugar.",
-      },
-      {
-        title: "Ready-to-Cook Convenience",
-        detail:
-          "Ideal for busy weekdays when you want a warm, nourishing meal in minutes.",
-      },
-      {
-        title: "Authentic Traditional Flavour",
-        detail:
-          "Enjoy as a comforting breakfast porridge or light wholesome evening bowl.",
-      },
-    ],
-    featured: true,
-  },
-  {
-    slug: "instant-kheer-500g",
-    name: "Instant Jaggery Kheer Mix by Devamrut | No Sugar Added - Healthy & Tastey | 500 Gram",
-    subtitle: "Creamy emmer-wheat jaggery kheer ready in 5–7 minutes",
-    category: "patented-products",
-    categoryLabel: "Patented Products",
-    netWeight: "500 g",
-    packFormat: "Hygienic Jar / Pack",
-    origin: "Maharashtra, India",
-    images: [
-      "/images/products/instant-kheer-500g.jpg",
-      "/images/products/500g products/kheer500g.jpg",
-    ],
-    summary:
-      "Traditional creamy kheer made effortless—crafted with emmer wheat, milk powder, cardamom (elaichi), and pure jaggery. Simply add boiling water and steam for 5–7 minutes.",
-    highlights: [
-      {
-        title: "Quick 5–7 Minute Preparation",
-        detail:
-          "Simply add 300–350 ml boiling water, cover, and steam for 5–7 minutes—no grain soaking required.",
-      },
-      {
-        title: "Wholesome Emmer Wheat Nutrition",
-        detail:
-          "Provides balanced protein, carbohydrates, and nutrients from emmer wheat, milk powder, and jaggery.",
-      },
-      {
-        title: "Traditional Elaichi Flavouring",
-        detail:
-          "Fragrant cardamom base that can be customized with ghee, roasted nuts, and dried fruits.",
-      },
-      {
-        title: "Naturally Sweetened Dessert",
-        detail:
-          "Sweetened exclusively with jaggery instead of refined white sugar.",
-      },
-    ],
-    preparation:
-      "Add 300–350 ml of boiling water, cover, and let steam for 5–7 minutes. Garnish with ghee or dry fruits if desired.",
-    featured: true,
-  },
-  /* 250g copies of Patented Products (except JVITAL) */
-  {
-    slug: "instant-suji-250g",
-    name: "Instant Suji Halwa Mix with Jaggery, 250g, No Added Sugar, No Preservatives",
-    subtitle: "Traditional Indian suji halwa mix naturally sweetened with jaggery",
-    category: "patented-products",
-    categoryLabel: "Patented Products",
-    netWeight: "250 g",
-    packFormat: "Hygienic Jar / Pack",
-    origin: "Maharashtra, India",
-    images: [
-      "/images/products/250g products/suji_halwa_250g_thumb.jpg",
-      "/images/products/250g products/suji_halwa_250g_2.jpg",
-      "/images/products/250g products/suji_halwa250g.jpg",
-    ],
-    summary:
-      "Prepare classic, aromatic suji halwa in minutes with Devamrut's 250g instant mix—naturally sweetened with jaggery, enriched with protein and iron, and made with zero added sugar or preservatives.",
-    highlights: [
-      {
-        title: "Classic Suji Halwa Convenience",
-        detail:
-          "Brings traditional homemade halwa flavour to your table with minimal prep time.",
-      },
-      {
-        title: "Rich in Protein & Iron",
-        detail:
-          "Wholesome ingredients provide nourishing warmth for family desserts and festive occasions.",
-      },
-      {
-        title: "No Added Sugar or Preservatives",
-        detail:
-          "Prepared with 100% natural ingredients and jaggery sweetness without artificial preservatives.",
-      },
-      {
-        title: "Authentic Spice & Jaggery Blend",
-        detail:
-          "Balanced aromatic spices complement rich jaggery flavour in every 250g pack.",
-      },
-    ],
-    featured: false,
-  },
-  {
-    slug: "instant-daliya-250g",
-    name: "Instant Daliya with Jaggery, 250g, High Protein, No Added Sugar or Preservatives",
-    subtitle: "High-protein cracked wheat & jaggery instant breakfast mix",
-    category: "patented-products",
-    categoryLabel: "Patented Products",
-    netWeight: "250 g",
-    packFormat: "Hygienic Jar / Pack",
-    origin: "IN / Maharashtra, India",
-    images: ["/images/products/250g products/diccocum_wheat_250g.jpg"],
-    summary:
-      "A high-protein, fiber-rich Instant Daliya mix crafted with cracked wheat and pure jaggery—ready to cook in minutes in a handy 250g pack with zero refined sugar and zero preservatives.",
-    highlights: [
-      {
-        title: "High Protein & Dietary Fiber",
-        detail:
-          "Combines wholesome cracked wheat (daliya) with nutrient-dense jaggery for sustained morning fullness.",
-      },
-      {
-        title: "Preservative-Free & No Added Sugar",
-        detail:
-          "Made cleanly without synthetic preservatives or refined white sugar.",
-      },
-      {
-        title: "Ready-to-Cook Convenience",
-        detail:
-          "Ideal for busy weekdays when you want a warm, nourishing meal in minutes.",
-      },
-      {
-        title: "Authentic Traditional Flavour",
-        detail:
-          "Enjoy as a comforting breakfast porridge or light wholesome evening bowl.",
-      },
-    ],
-    featured: false,
-  },
-  {
-    slug: "instant-kheer-250g",
-    name: "Instant Jaggery Kheer Mix by Devamrut | No Sugar Added - Healthy & Tastey | 250 Gram",
-    subtitle: "Creamy emmer-wheat jaggery kheer ready in 5–7 minutes",
-    category: "patented-products",
-    categoryLabel: "Patented Products",
-    netWeight: "250 g",
-    packFormat: "Hygienic Jar / Pack",
-    origin: "Maharashtra, India",
-    images: ["/images/products/250g products/kheer_250g.jpg"],
-    summary:
-      "Traditional creamy kheer made effortless in a 250g pack—crafted with emmer wheat, milk powder, cardamom (elaichi), and pure jaggery. Simply add boiling water and steam for 5–7 minutes.",
-    highlights: [
-      {
-        title: "Quick 5–7 Minute Preparation",
-        detail:
-          "Simply add boiling water, cover, and steam for 5–7 minutes—no grain soaking required.",
-      },
-      {
-        title: "Wholesome Emmer Wheat Nutrition",
-        detail:
-          "Provides balanced protein, carbohydrates, and nutrients from emmer wheat, milk powder, and jaggery.",
-      },
-      {
-        title: "Traditional Elaichi Flavouring",
-        detail:
-          "Fragrant cardamom base that can be customized with ghee, roasted nuts, and dried fruits.",
-      },
-      {
-        title: "Naturally Sweetened Dessert",
-        detail:
-          "Sweetened exclusively with jaggery instead of refined white sugar.",
-      },
-    ],
-    preparation:
-      "Add boiling water, cover, and let steam for 5–7 minutes. Garnish with ghee or dry fruits if desired.",
-    featured: false,
   },
   {
     slug: "jaggery-powder-jar-500",
@@ -443,39 +448,40 @@ export const PRODUCTS: Product[] = [
     featured: true,
   },
   {
-    slug: "jaggery-tub-900",
-    name: "Jaggery Tub 900g / Gud/Gur/Vellam/Organic Jaggery/Quality Jaggery By Vgrow TRADERS",
-    subtitle: "Traditional sugarcane jaggery in a reusable 900g family tub",
+    slug: "chocolate-jaggery-450",
+    name: "Chocolate Jaggery Granules -450GM",
+    subtitle: "Family pack of cocoa-infused natural jaggery granules",
     category: "plain-jaggery",
     categoryLabel: "Plain Jaggery",
-    netWeight: "900 g",
-    packFormat: "Sealed Family Tub",
+    netWeight: "450 g",
+    packFormat: "Family Jar / Pack",
     origin: "Maharashtra, India",
-    images: ["/images/products/jaggery-tub-900.webp"],
+    images: ["/images/products/chocolate-jaggery-450.png"],
     summary:
-      "Made from pure sugarcane juice to retain essential vitamins and minerals, this 900g quality jaggery tub offers authentic flavour for everyday cooking, beverages, and traditional Indian sweets.",
+      "Family-sized 450g pack of DEVAMRUT Chocolate Jaggery Granules blending natural jaggery powder and cocoa for milkshakes, desserts, baking, and everyday treats.",
     highlights: [
       {
-        title: "Pure Sugarcane Goodness",
+        title: "Wholesome Chocolate Twist",
         detail:
-          "Crafted from pure sugarcane juice, preserving natural vitamins and minerals for wholesome household sweetening.",
+          "Pairs unrefined sugarcane jaggery sweetness with rich cocoa aroma for healthier family treats.",
       },
       {
-        title: "Traditional Wellness Benefits",
+        title: "Multi-Purpose Usage",
         detail:
-          "Widely trusted as a natural kitchen staple to soothe seasonal throat discomfort and support smooth digestion.",
+          "Ideal for mixing into warm milk, cold shakes, brownies, puddings, and breakfast bowls.",
       },
       {
-        title: "Natural Sugar & Honey Alternative",
+        title: "Thoughtful Ingredients",
         detail:
-          "Offers an authentic, unrefined alternative to white sugar in everyday family meals and beverages.",
+          "Formulated with natural jaggery powder, cocoa powder, and chocolate flavour.",
       },
       {
-        title: "Versatile Culinary & Beverage Use",
+        title: "450g Value Size",
         detail:
-          "Ideal for kheer, halwa, cakes, burfi, tea, coffee, sharbat, and warm milk.",
+          "Generous pack size suited for regular family use and hospitality.",
       },
     ],
+    ingredients: "Natural Jaggery Powder, Cocoa Powder, Chocolate Flavour.",
     featured: false,
   },
   {
@@ -516,40 +522,39 @@ export const PRODUCTS: Product[] = [
     featured: false,
   },
   {
-    slug: "chocolate-jaggery-450",
-    name: "Chocolate Jaggery Granules -450GM",
-    subtitle: "Family pack of cocoa-infused natural jaggery granules",
+    slug: "jaggery-tub-900",
+    name: "Jaggery Tub 900g / Gud/Gur/Vellam/Organic Jaggery/Quality Jaggery By Vgrow TRADERS",
+    subtitle: "Traditional sugarcane jaggery in a reusable 900g family tub",
     category: "plain-jaggery",
     categoryLabel: "Plain Jaggery",
-    netWeight: "450 g",
-    packFormat: "Family Jar / Pack",
+    netWeight: "900 g",
+    packFormat: "Sealed Family Tub",
     origin: "Maharashtra, India",
-    images: ["/images/products/chocolate-jaggery-450.png"],
+    images: ["/images/products/jaggery-tub-900.webp"],
     summary:
-      "Family-sized 450g pack of DEVAMRUT Chocolate Jaggery Granules blending natural jaggery powder and cocoa for milkshakes, desserts, baking, and everyday treats.",
+      "Made from pure sugarcane juice to retain essential vitamins and minerals, this 900g quality jaggery tub offers authentic flavour for everyday cooking, beverages, and traditional Indian sweets.",
     highlights: [
       {
-        title: "Wholesome Chocolate Twist",
+        title: "Pure Sugarcane Goodness",
         detail:
-          "Pairs unrefined sugarcane jaggery sweetness with rich cocoa aroma for healthier family treats.",
+          "Crafted from pure sugarcane juice, preserving natural vitamins and minerals for wholesome household sweetening.",
       },
       {
-        title: "Multi-Purpose Usage",
+        title: "Traditional Wellness Benefits",
         detail:
-          "Ideal for mixing into warm milk, cold shakes, brownies, puddings, and breakfast bowls.",
+          "Widely trusted as a natural kitchen staple to soothe seasonal throat discomfort and support smooth digestion.",
       },
       {
-        title: "Thoughtful Ingredients",
+        title: "Natural Sugar & Honey Alternative",
         detail:
-          "Formulated with natural jaggery powder, cocoa powder, and chocolate flavour.",
+          "Offers an authentic, unrefined alternative to white sugar in everyday family meals and beverages.",
       },
       {
-        title: "450g Value Size",
+        title: "Versatile Culinary & Beverage Use",
         detail:
-          "Generous pack size suited for regular family use and hospitality.",
+          "Ideal for kheer, halwa, cakes, burfi, tea, coffee, sharbat, and warm milk.",
       },
     ],
-    ingredients: "Natural Jaggery Powder, Cocoa Powder, Chocolate Flavour.",
     featured: false,
   },
   {
@@ -604,7 +609,10 @@ export const PRODUCTS: Product[] = [
     netWeight: "250 g",
     packFormat: "Sealed Premix Jar",
     origin: "Maharashtra, India",
-    images: ["/images/products/250g products/basundi_tea_250g.jpg"],
+    images: [
+      "/images/products/250g products/basundi_tea_250g_thumb.jpg",
+      "/images/products/250g products/basundi_tea_250g.jpg",
+    ],
     summary:
       "An aromatic instant tea premix inspired by classic Maharashtrian Basundi in a compact 250g jar, naturally sweetened with jaggery for a creamy, comforting cup at home, office, or while travelling.",
     highlights: [
@@ -760,7 +768,10 @@ export const PRODUCTS: Product[] = [
     netWeight: "250 g",
     packFormat: "Sealed Premix Jar",
     origin: "Maharashtra, India",
-    images: ["/images/products/250g products/lemon_tea_250g.jpg"],
+    images: [
+      "/images/products/250g products/lemon_tea_250g_thumb.jpg",
+      "/images/products/250g products/lemon_tea_250g.jpg",
+    ],
     summary:
       "A crisp, zesty instant lemon tea sweetened with natural jaggery in a handy 250g jar—easy to prepare in seconds for refreshing everyday hydration and tea breaks.",
     highlights: [
@@ -791,14 +802,17 @@ export const PRODUCTS: Product[] = [
   },
   {
     slug: "jaggery-chocolate-tea",
-    name: "Instant Jaggery Chocolate Tea | Smooth, Aromatic & Comforting | Rich Chocolate & Natural Jaggery Blend",
+    name: "Instant Jaggery Chocolate Tea | 250gm | Smooth, Aromatic & Comforting | Rich Chocolate & Natural Jaggery Blend",
     subtitle: "Comforting instant jaggery tea blended with rich chocolate flavour",
     category: "tea-premixes",
     categoryLabel: "Tea Premixes",
-    netWeight: "Standard Jar Pack",
+    netWeight: "250 g",
     packFormat: "Sealed Premix Jar",
     origin: "Maharashtra, India",
-    images: ["/images/products/jaggery-chocolate-tea.jpg"],
+    images: [
+      "/images/products/jaggery-chocolate-tea-thumb.jpg",
+      "/images/products/jaggery-chocolate-tea.jpg",
+    ],
     summary:
       "An indulgent instant tea premix blending natural sugarcane jaggery with rich chocolate flavour for a warm, smooth cup ready in moments without refined white sugar.",
     highlights: [
@@ -958,7 +972,10 @@ export const PRODUCTS: Product[] = [
     netWeight: "250 g",
     packFormat: "Sealed Premix Jar",
     origin: "Maharashtra, India",
-    images: ["/images/products/250g products/hot_coffee_250g.jpg"],
+    images: [
+      "/images/products/250g products/hot_coffee_250g_thumb.jpg",
+      "/images/products/250g products/hot_coffee_250g.jpg",
+    ],
     summary:
       "A rich, aromatic instant hot coffee premix sweetened with pure jaggery instead of refined sugar in a convenient 250g jar—just stir into hot milk for a warm, satisfying cup anytime.",
     highlights: [
