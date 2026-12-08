@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   return (
-    <div className="pt-24 pb-20">
+    <div className="pt-24 pb-20 overflow-x-hidden">
       <section className="section-container">
         <div className="text-center max-w-2xl mx-auto mb-12 md:mb-16">
           <span className="text-label mb-3 block">Get In Touch</span>
@@ -27,7 +27,7 @@ export default function ContactPage() {
         <div className="grid gap-6 lg:gap-8 lg:grid-cols-12 items-stretch max-w-5xl mx-auto">
           {/* Left Saffron Card: Brand, Location & Support Hours */}
           <aside
-            className="lg:col-span-5 relative overflow-hidden rounded-[28px] p-8 md:p-10 text-white flex flex-col justify-between"
+            className="lg:col-span-5 min-w-0 relative overflow-hidden rounded-[24px] sm:rounded-[28px] p-6 sm:p-8 md:p-10 text-white flex flex-col justify-between"
             style={{
               background:
                 "linear-gradient(155deg, rgb(var(--accent-dark)) 0%, rgb(var(--saffron-dark)) 100%)",
@@ -40,7 +40,7 @@ export default function ContactPage() {
               <span className="inline-flex items-center gap-2 rounded-full bg-white/15 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.16em]">
                 Let&apos;s Talk
               </span>
-              <h2 className="mt-6 font-serif text-3xl md:text-[36px] leading-[1.15] font-medium">
+              <h2 className="mt-6 font-serif text-2xl sm:text-3xl md:text-[36px] leading-[1.15] font-medium">
                 Let&apos;s start a
                 <br />
                 conversation
@@ -52,72 +52,74 @@ export default function ContactPage() {
             </div>
 
             <div className="relative z-10 mt-8 space-y-4 border-t border-white/20 pt-6">
-              <div className="flex items-start gap-3.5">
+              <div className="flex items-start gap-3.5 min-w-0">
                 <MapPin className="w-5 h-5 shrink-0 mt-0.5 text-white/90" />
-                <div>
+                <div className="min-w-0">
                   <p className="text-[11px] uppercase tracking-[0.14em] text-white/70">
                     Origin &amp; Brand
                   </p>
-                  <p className="text-sm font-medium text-white">
+                  <p className="text-sm font-medium text-white break-words">
                     {SITE.legalName} • {SITE.origin}
                   </p>
                 </div>
               </div>
 
-              <div className="flex items-start gap-3.5">
+              <div className="flex items-start gap-3.5 min-w-0">
                 <Clock className="w-5 h-5 shrink-0 mt-0.5 text-white/90" />
-                <div>
+                <div className="min-w-0">
                   <p className="text-[11px] uppercase tracking-[0.14em] text-white/70">
                     Support Hours
                   </p>
-                  <p className="text-sm font-medium text-white">{SITE.hours}</p>
+                  <p className="text-sm font-medium text-white break-words">
+                    {SITE.hours}
+                  </p>
                 </div>
               </div>
             </div>
           </aside>
 
           {/* Right Panel: Unique Direct Channels (Each displayed once) */}
-          <div className="lg:col-span-7 flex flex-col justify-between gap-4">
+          <div className="lg:col-span-7 min-w-0 flex flex-col justify-between gap-4">
             <a
               href={SITE.phoneHref}
-              className="group flex items-center justify-between gap-4 rounded-[24px] border border-border/80 bg-surface-elevated p-6 md:p-7 shadow-xs transition-all duration-300 hover:border-accent hover:shadow-md"
+              className="group flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 rounded-[22px] sm:rounded-[24px] border border-border/80 bg-surface-elevated p-5 sm:p-6 md:p-7 shadow-xs transition-all duration-300 hover:border-accent hover:shadow-md"
             >
-              <div className="flex items-center gap-4">
-                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-surface-secondary text-accent-dark transition-transform duration-300 group-hover:scale-105">
+              <div className="flex items-center gap-3.5 sm:gap-4 min-w-0">
+                <span className="flex h-11 w-11 sm:h-12 sm:w-12 shrink-0 items-center justify-center rounded-2xl bg-surface-secondary text-accent-dark transition-transform duration-300 group-hover:scale-105">
                   <Phone className="w-5 h-5" />
                 </span>
-                <div>
+                <div className="min-w-0">
                   <p className="text-xs font-semibold uppercase tracking-wider text-content-tertiary">
                     Call Us
                   </p>
-                  <p className="mt-0.5 text-lg font-bold text-content">
+                  <p className="mt-0.5 text-base sm:text-lg font-bold text-content break-words">
                     {SITE.phoneDisplay}
                   </p>
                 </div>
               </div>
-              <span className="rounded-full border border-border-secondary px-4 py-2 text-xs font-semibold text-content group-hover:bg-surface-secondary">
+              <span className="self-start sm:self-auto shrink-0 rounded-full border border-border-secondary px-4 py-2 text-xs font-semibold text-content group-hover:bg-surface-secondary">
                 Call Now →
               </span>
             </a>
 
             <a
               href={SITE.emailHref}
-              className="group flex items-center justify-between gap-4 rounded-[24px] border border-border/80 bg-surface-elevated p-6 md:p-7 shadow-xs transition-all duration-300 hover:border-accent hover:shadow-md"
+              className="group flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 rounded-[22px] sm:rounded-[24px] border border-border/80 bg-surface-elevated p-5 sm:p-6 md:p-7 shadow-xs transition-all duration-300 hover:border-accent hover:shadow-md"
             >
-              <div className="flex items-center gap-4 min-w-0">
-                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-surface-secondary text-accent-dark transition-transform duration-300 group-hover:scale-105">
+              <div className="flex items-center gap-3.5 sm:gap-4 min-w-0">
+                <span className="flex h-11 w-11 sm:h-12 sm:w-12 shrink-0 items-center justify-center rounded-2xl bg-surface-secondary text-accent-dark transition-transform duration-300 group-hover:scale-105">
                   <Mail className="w-5 h-5" />
                 </span>
-                <div className="min-w-0">
+                <div className="min-w-0 flex-1">
                   <p className="text-xs font-semibold uppercase tracking-wider text-content-tertiary">
                     Email Us
                   </p>
-                  <p className="mt-0.5 text-lg font-bold text-content truncate">
+                  <p className="mt-0.5 text-base sm:text-lg font-bold text-content break-all sm:break-normal sm:truncate">
                     {SITE.email}
                   </p>
                 </div>
               </div>
-              <span className="shrink-0 rounded-full border border-border-secondary px-4 py-2 text-xs font-semibold text-content group-hover:bg-surface-secondary">
+              <span className="self-start sm:self-auto shrink-0 rounded-full border border-border-secondary px-4 py-2 text-xs font-semibold text-content group-hover:bg-surface-secondary">
                 Send Email →
               </span>
             </a>
@@ -126,26 +128,26 @@ export default function ContactPage() {
               href={getWhatsAppEnquiryUrl()}
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex items-center justify-between gap-4 rounded-[24px] border-2 border-[#25D366]/35 bg-[#25D366]/5 p-6 md:p-7 shadow-xs transition-all duration-300 hover:border-[#25D366] hover:shadow-md"
+              className="group flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 rounded-[22px] sm:rounded-[24px] border-2 border-[#25D366]/35 bg-[#25D366]/5 p-5 sm:p-6 md:p-7 shadow-xs transition-all duration-300 hover:border-[#25D366] hover:shadow-md"
             >
-              <div className="flex items-center gap-4">
+              <div className="flex items-center gap-3.5 sm:gap-4 min-w-0">
                 <span
-                  className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl text-white transition-transform duration-300 group-hover:scale-105"
+                  className="flex h-11 w-11 sm:h-12 sm:w-12 shrink-0 items-center justify-center rounded-2xl text-white transition-transform duration-300 group-hover:scale-105"
                   style={{ background: "#25D366" }}
                 >
                   <MessageCircle className="w-5 h-5" />
                 </span>
-                <div>
+                <div className="min-w-0">
                   <p className="text-xs font-semibold uppercase tracking-wider text-content-tertiary">
                     WhatsApp
                   </p>
-                  <p className="mt-0.5 text-lg font-bold text-content">
+                  <p className="mt-0.5 text-base sm:text-lg font-bold text-content break-words">
                     Chat directly with our team
                   </p>
                 </div>
               </div>
               <span
-                className="shrink-0 rounded-full px-4 py-2 text-xs font-semibold text-white"
+                className="self-start sm:self-auto shrink-0 rounded-full px-4 py-2 text-xs font-semibold text-white"
                 style={{ background: "#25D366" }}
               >
                 Open Chat →

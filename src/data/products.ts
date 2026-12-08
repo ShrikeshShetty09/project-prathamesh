@@ -801,6 +801,44 @@ export const PRODUCTS: Product[] = [
     featured: false,
   },
   {
+    slug: "jaggery-chocolate-tea-500g",
+    name: "Instant Jaggery Chocolate Tea | 500gm | Smooth, Aromatic & Comforting | Rich Chocolate & Natural Jaggery Blend",
+    subtitle: "Comforting instant jaggery tea blended with rich chocolate flavour",
+    category: "tea-premixes",
+    categoryLabel: "Tea Premixes",
+    netWeight: "500 g",
+    packFormat: "Sealed Premix Jar",
+    origin: "Maharashtra, India",
+    images: ["/images/products/500g products/chocolate_tea_500g.jpg"],
+    summary:
+      "An indulgent instant tea premix blending natural sugarcane jaggery with rich chocolate flavour in a 500g family jar for a warm, smooth cup ready in moments without refined white sugar.",
+    highlights: [
+      {
+        title: "Natural Jaggery & Chocolate Fusion",
+        detail:
+          "Combines mellow, unrefined sugarcane jaggery sweetness with rich cocoa notes in every sip.",
+      },
+      {
+        title: "Zero Refined White Sugar",
+        detail:
+          "Naturally sweetened with jaggery powder instead of refined sugar.",
+      },
+      {
+        title: "Smooth & Aromatic Instant Blend",
+        detail:
+          "Balanced instant formulation crafted for rich aroma and a comforting café-style tea experience at home.",
+      },
+      {
+        title: "500g Family Pack",
+        detail:
+          "Generous jar size suited for regular household tea breaks, guests, and office pantries.",
+      },
+    ],
+    preparation:
+      "Add the required spoonful to hot water or warm milk, stir well until dissolved, and enjoy fresh.",
+    featured: false,
+  },
+  {
     slug: "jaggery-chocolate-tea",
     name: "Instant Jaggery Chocolate Tea | 250gm | Smooth, Aromatic & Comforting | Rich Chocolate & Natural Jaggery Blend",
     subtitle: "Comforting instant jaggery tea blended with rich chocolate flavour",
