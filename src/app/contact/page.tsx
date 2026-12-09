@@ -59,10 +59,16 @@ export default function ContactPage() {
                     Origin &amp; Brand
                   </p>
                   <p className="text-sm font-semibold text-white break-words">
-                    {SITE.legalName}
+                    {SITE.manufacturerName}
                   </p>
                   <p className="mt-1 text-xs sm:text-sm font-medium text-white/90 leading-relaxed break-words">
                     {SITE.address}
+                  </p>
+                  <p className="mt-3 text-[11px] uppercase tracking-[0.14em] text-white/75 font-semibold">
+                    Marketing Unit :
+                  </p>
+                  <p className="mt-0.5 text-xs sm:text-sm font-medium text-white/90 leading-relaxed break-words">
+                    {SITE.marketingUnitAddress}
                   </p>
                 </div>
               </div>
@@ -122,23 +128,29 @@ export default function ContactPage() {
 
               <div className="space-y-2.5 border-t border-border/50 pt-4">
                 {SITE.emails.map((item) => (
-                  <a
-                    key={item.address}
-                    href={item.href}
-                    className="group flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 rounded-xl border border-border/60 bg-surface px-4 py-3 transition-all hover:border-accent hover:bg-surface-secondary/50"
-                  >
-                    <div className="min-w-0">
-                      <span className="block text-[10px] font-bold uppercase tracking-wider text-content-tertiary">
-                        {item.label}
+                  <div key={item.address} className="space-y-1.5">
+                    {item.address === "sales@devamrut.in" && (
+                      <p className="pt-1 text-xs font-semibold text-accent-dark">
+                        For White Labelling and Bulk order, Contact :
+                      </p>
+                    )}
+                    <a
+                      href={item.href}
+                      className="group flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 rounded-xl border border-border/60 bg-surface px-4 py-3 transition-all hover:border-accent hover:bg-surface-secondary/50"
+                    >
+                      <div className="min-w-0">
+                        <span className="block text-[10px] font-bold uppercase tracking-wider text-content-tertiary">
+                          {item.label}
+                        </span>
+                        <span className="block text-sm sm:text-base font-bold text-content break-all sm:break-normal group-hover:text-accent-dark transition-colors">
+                          {item.address}
+                        </span>
+                      </div>
+                      <span className="self-start sm:self-auto shrink-0 rounded-full border border-border-secondary bg-surface-elevated px-3.5 py-1.5 text-xs font-semibold text-content group-hover:bg-surface-secondary">
+                        Send Email →
                       </span>
-                      <span className="block text-sm sm:text-base font-bold text-content break-all sm:break-normal group-hover:text-accent-dark transition-colors">
-                        {item.address}
-                      </span>
-                    </div>
-                    <span className="self-start sm:self-auto shrink-0 rounded-full border border-border-secondary bg-surface-elevated px-3.5 py-1.5 text-xs font-semibold text-content group-hover:bg-surface-secondary">
-                      Send Email →
-                    </span>
-                  </a>
+                    </a>
+                  </div>
                 ))}
               </div>
             </div>

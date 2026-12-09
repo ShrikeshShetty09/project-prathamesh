@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ArrowRight, CheckCircle2, Gift, MessageCircle } from "lucide-react";
+import { ArrowRight, CheckCircle2, Cookie, Gift, MessageCircle } from "lucide-react";
 import { ProductCard } from "@/components/ProductCard";
 import { CertifiedBySection } from "@/components/sections/CertifiedBySection";
 import { ProcessSection } from "@/components/sections/ProcessSection";
@@ -66,6 +66,12 @@ const RANGE_ITEMS = [
     slug: "combo-pack",
     image: "/images/products/combo-coffee-250g.jpg",
     description: "Cold & Hot Coffee + Lemon & Basundi Tea 250g dual combos",
+  },
+  {
+    title: "Cookies",
+    slug: "cookies",
+    image: null as string | null,
+    description: "Wholesome jaggery-sweetened cookies — Coming Soon",
   },
   {
     title: "Festive Gifting",
@@ -294,7 +300,11 @@ export function HomeClient() {
                       />
                     ) : (
                       <div className="flex flex-col items-center justify-center text-accent-dark gap-2">
-                        <Gift className="w-10 h-10" />
+                        {item.slug === "cookies" ? (
+                          <Cookie className="w-10 h-10" />
+                        ) : (
+                          <Gift className="w-10 h-10" />
+                        )}
                         <span className="rounded-full bg-surface-secondary px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider">
                           Coming Soon
                         </span>

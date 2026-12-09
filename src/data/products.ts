@@ -6,6 +6,7 @@ export type CategorySlug =
   | "coffee-premixes"
   | "sachet"
   | "combo-pack"
+  | "cookies"
   | "festive-gifting";
 
 export interface CategoryInfo {
@@ -73,6 +74,12 @@ export const CATEGORIES: CategoryInfo[] = [
     name: "Combo Pack",
     shortDesc:
       "Value dual-jar combo packs pairing our 250g instant jaggery coffee and tea premixes.",
+  },
+  {
+    slug: "cookies",
+    name: "Cookies",
+    shortDesc:
+      "Wholesome jaggery-sweetened cookies and baked treats — Coming Soon.",
   },
   {
     slug: "festive-gifting",
@@ -446,6 +453,44 @@ export const PRODUCTS: Product[] = [
     ],
     ingredients: "100% Pure Natural Sugarcane Jaggery (Gur/Gud).",
     featured: true,
+  },
+  {
+    slug: "jaggery-powder-30kg",
+    name: "Devamrut Jaggery Powder / Khandsari Sugar | 30 kg Bulk Packet | 100% Natural & Chemical Free | Commercial & White Labelling Supply",
+    subtitle:
+      "Chemical-free 30 kg bulk sugarcane jaggery powder pack for commercial, bakery & industrial use",
+    category: "plain-jaggery",
+    categoryLabel: "Plain Jaggery",
+    netWeight: "30 kg",
+    packFormat: "30 kg Sealed Bulk Bag",
+    origin: "Daund, Pune, Maharashtra, India",
+    images: ["/images/products/jaggery-powder-30kg.jpg"],
+    summary:
+      "A 30 kg bulk commercial pack of 100% natural, chemical-free sugarcane Jaggery Powder / Khandsari Sugar manufactured by Cybas Agro Nutraceuticals—ideal for sweet marts, bakeries, food processors, HORECA kitchens, and white-labelling partners.",
+    highlights: [
+      {
+        title: "Direct Refined Sugar Alternative",
+        detail:
+          "Replaces refined white sugar cleanly across commercial sweets, beverages, bakery goods, and large-scale culinary recipes.",
+      },
+      {
+        title: "100% Natural Sugarcane Juice",
+        detail:
+          "Prepared purely from sugarcane juice without synthetic bleaches or chemical clarifiers, retaining natural sweetness and aroma.",
+      },
+      {
+        title: "Hygienic Commercial 30 kg Sack",
+        detail:
+          "Packed safely in a moisture-protected 30 kg woven bulk bag engineered at an ISO 9001:2015 certified facility.",
+      },
+      {
+        title: "Bulk, Institutional & White-Label Supply",
+        detail:
+          "Tailored for food manufacturers, distributors, catering kitchens, and custom private-label orders.",
+      },
+    ],
+    ingredients: "100% Natural Sugarcane Juice.",
+    featured: false,
   },
   {
     slug: "chocolate-jaggery-450",

@@ -3,13 +3,13 @@
 import { motion } from "framer-motion";
 
 const CERTIFICATIONS = [
-  "Central FSSAI",
-  "IEC",
-  "ISO",
-  "GST",
-  "Udyam",
-  "Trade Mark",
-  "USFDA",
+  { name: "Central FSSAI", logo: "/images/certifications/fssai.jpg" },
+  { name: "IEC", logo: "/images/certifications/iec.png" },
+  { name: "ISO", logo: "/images/certifications/iso.png" },
+  { name: "GST", logo: "/images/certifications/gst.jpg" },
+  { name: "MSME / Udyam", logo: "/images/certifications/msme.jpg" },
+  { name: "Trade Mark", logo: "/images/certifications/trademark.png" },
+  { name: "USFDA", logo: "/images/certifications/usfda.jpg" },
 ];
 
 function CertificationStrip({ ariaHidden = false }: { ariaHidden?: boolean }) {
@@ -18,12 +18,22 @@ function CertificationStrip({ ariaHidden = false }: { ariaHidden?: boolean }) {
       aria-hidden={ariaHidden}
       className="flex shrink-0 flex-nowrap items-center gap-8 sm:gap-12 md:gap-16 pr-8 sm:pr-12 md:pr-16"
     >
-      {CERTIFICATIONS.map((label) => (
+      {CERTIFICATIONS.map((cert) => (
         <div
-          key={label}
-          className="shrink-0 whitespace-nowrap min-w-[170px] sm:min-w-[195px] text-center rounded-full bg-surface-elevated border border-border/80 px-8 py-3.5 sm:py-4 font-serif text-sm sm:text-base font-semibold tracking-wide text-content shadow-[0_4px_16px_-6px_rgba(196,160,91,0.18)] hover:border-accent hover:text-accent-dark transition-colors duration-300"
+          key={cert.name}
+          className="shrink-0 min-w-[180px] sm:min-w-[210px] flex flex-col items-center justify-center gap-3 rounded-2xl bg-white border border-border/80 px-6 py-4 shadow-[0_6px_20px_-6px_rgba(196,160,91,0.18)] hover:border-accent transition-colors duration-300"
         >
-          {label}
+          <div className="h-14 sm:h-16 w-full flex items-center justify-center">
+            <img
+              src={cert.logo}
+              alt={cert.name}
+              loading="lazy"
+              className="max-h-full max-w-[130px] object-contain"
+            />
+          </div>
+          <span className="whitespace-nowrap font-serif text-sm sm:text-base font-semibold tracking-wide text-content">
+            {cert.name}
+          </span>
         </div>
       ))}
     </div>
