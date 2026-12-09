@@ -104,13 +104,18 @@ export function HomeClient() {
     <div>
       {/* 1. Hero Section: Only Devamrut Jaggery Product Showcase image, no text */}
       <section className="pt-16 md:pt-[72px] w-full bg-[#E8D5BA] overflow-hidden">
-        <div className="mx-auto max-w-[1920px]">
+        <motion.div
+          initial={{ opacity: 0, scale: 1.04, y: 12 }}
+          animate={{ opacity: 1, scale: 1, y: 0 }}
+          transition={{ duration: 0.95, ease: [0.22, 1, 0.36, 1] }}
+          className="mx-auto max-w-[1920px]"
+        >
           <img
             src="/images/banners/Devamrut Jaggery Product Showcase.png"
             alt="Devamrut Jaggery Product Showcase"
             className="w-full h-auto block object-contain md:object-cover object-center"
           />
-        </div>
+        </motion.div>
       </section>
 
       {/* 2. About Our Products Video Showcase (below Hero) */}
