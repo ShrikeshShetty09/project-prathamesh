@@ -72,7 +72,7 @@ export const CATEGORIES: CategoryInfo[] = [
     slug: "combo-pack",
     name: "Combo Pack",
     shortDesc:
-      "Value multi-pack combos of our pure jaggery and instant premix favourites — Coming Soon.",
+      "Value dual-jar combo packs pairing our 250g instant jaggery coffee and tea premixes.",
   },
   {
     slug: "festive-gifting",
@@ -1136,6 +1136,92 @@ export const PRODUCTS: Product[] = [
           "Hygienically sealed sachet keeps aroma locked until the moment you brew.",
       },
     ],
+    featured: false,
+  },
+  {
+    slug: "combo-coffee-250g",
+    name: "Instant Jaggery Coffee Combo (Cold Coffee + Hot Coffee) | 250g × 2 | No Refined Sugar | Smooth Aroma & Taste | Brew Hot or Chilled at Home",
+    subtitle:
+      "Dual 250g jar combo of Instant Jaggery Cold Coffee & Hot Coffee premixes",
+    category: "combo-pack",
+    categoryLabel: "Combo Pack",
+    netWeight: "500 g (250 g × 2)",
+    packFormat: "2 Sealed Premix Jars (Combo)",
+    origin: "Maharashtra, India",
+    images: [
+      "/images/products/combo-coffee-250g.jpg",
+      "/images/products/250g products/cold_coffee_250g_thumb.jpg",
+      "/images/products/250g products/hot_coffee_250g_thumb.jpg",
+    ],
+    summary:
+      "Enjoy the best of both worlds with Devamrut's Instant Jaggery Coffee Combo—combining one 250g jar of Instant Jaggery Cold Coffee and one 250g jar of Instant Jaggery Hot Coffee, both sweetened naturally with pure jaggery and zero refined white sugar.",
+    highlights: [
+      {
+        title: "Cold Coffee + Hot Coffee 250g Duo",
+        detail:
+          "Includes one 250g jar of Cold Coffee premix and one 250g jar of Hot Coffee premix for every mood and season.",
+      },
+      {
+        title: "Zero Refined Sugar Added",
+        detail:
+          "Both premixes are sweetened naturally with jaggery, eliminating the need for refined white sugar or syrups.",
+      },
+      {
+        title: "Rich Aroma & Smooth Jaggery Finish",
+        detail:
+          "Delivers café-style chilled coffee when blended cold and a comforting, balanced roast when brewed steaming hot.",
+      },
+      {
+        title: "Quick Everyday Brewing",
+        detail:
+          "Blend Cold Coffee with cold milk and ice cubes, or stir Hot Coffee into hot milk for instant preparation in seconds.",
+      },
+    ],
+    preparation:
+      "Cold Coffee: Blend premix with cold milk and ice cubes until frothy and serve chilled. Hot Coffee: Add premix to hot milk, stir well, and enjoy immediately.",
+    featured: false,
+  },
+  {
+    slug: "combo-tea-250g",
+    name: "Instant Jaggery Tea Combo (Lemon Tea + Basundi Tea) | 250g × 2 | Refreshing Citrus & Rich Traditional Flavour | Smooth & Aromatic",
+    subtitle:
+      "Dual 250g jar combo pairing Instant Jaggery Lemon Tea & Basundi Tea premixes",
+    category: "combo-pack",
+    categoryLabel: "Combo Pack",
+    netWeight: "500 g (250 g × 2)",
+    packFormat: "2 Sealed Premix Jars (Combo)",
+    origin: "Maharashtra, India",
+    images: [
+      "/images/products/combo-tea-250g.jpg",
+      "/images/products/250g products/lemon_tea_250g_thumb.jpg",
+      "/images/products/250g products/basundi_tea_250g_thumb.jpg",
+    ],
+    summary:
+      "Pair two signature Devamrut tea blends in one convenient combo—one 250g jar of zesty Instant Jaggery Lemon Tea and one 250g jar of rich, aromatic Instant Jaggery Basundi Tea, both naturally sweetened with pure jaggery.",
+    highlights: [
+      {
+        title: "Lemon Tea + Basundi Tea 250g Duo",
+        detail:
+          "Combines crisp, refreshing citrus Lemon Tea with nostalgic Maharashtrian Basundi-inspired tea in compact 250g jars.",
+      },
+      {
+        title: "Zesty Citrus & Creamy Tradition",
+        detail:
+          "Enjoy tangy lemon-jaggery refreshment during warm afternoons and soothing, smooth basundi flavour morning or evening.",
+      },
+      {
+        title: "Naturally Sweetened with Jaggery",
+        detail:
+          "Formulated with natural sugarcane jaggery sweetness and balanced aromatics without refined sugar.",
+      },
+      {
+        title: "Effortless Instant Preparation",
+        detail:
+          "Mix Lemon Tea in hot or chilled water and Basundi Tea in hot water for quick, consistent cups at home, office, or travel.",
+      },
+    ],
+    preparation:
+      "Lemon Tea: Mix with hot or chilled water as preferred, stir well, and serve. Basundi Tea: Add premix to hot water, stir well until dissolved, and serve warm.",
     featured: false,
   },
 ];

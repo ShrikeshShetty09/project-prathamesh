@@ -8,9 +8,25 @@ export const SITE = {
   phoneDisplay: "+91 95033 01177",
   phoneHref: "tel:+919503301177",
   whatsappNumber: "919503301177",
-  email: "hello@devamrut.in",
-  emailHref: "mailto:hello@devamrut.in",
+  email: "customercare@devamrut.in",
+  emailHref: "mailto:customercare@devamrut.in",
+  emails: [
+    {
+      label: "Customer Care",
+      address: "customercare@devamrut.in",
+      href: "mailto:customercare@devamrut.in",
+    },
+    {
+      label: "Sales",
+      address: "sales@devamrut.in",
+      href: "mailto:sales@devamrut.in",
+    },
+  ],
   origin: "Maharashtra, India",
+  address:
+    "2B, 5, 5/6, Flat No, MBP Chambers, 2nd Floor, Sno-156, Pune - Solapur Rd, Lohiya Nagar, Laxmi Vihar, Hadapsar, Pune, Maharashtra 411028",
+  mapEmbedUrl:
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3783.4!2d73.9288222!3d18.5023685!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2c1f0bd265665%3A0xc19ad3ceeb499f6e!2sCYBAS%20AGRO%20NUTRACEUTICALS!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin",
   hours: "Monday – Saturday, 10:00 AM – 6:30 PM IST",
   logo: "/images/devamrut-logo.png",
 };

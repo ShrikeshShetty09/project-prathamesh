@@ -12,6 +12,7 @@ import {
   ShieldCheck,
   Target,
 } from "lucide-react";
+import { CertifiedBySection } from "@/components/sections/CertifiedBySection";
 import { getWhatsAppEnquiryUrl } from "@/data/site";
 
 const CAPACITY_CARDS = [
@@ -321,7 +322,10 @@ export function AboutClient() {
         </div>
       </section>
 
-      {/* 5. Bottom Enquiry CTA */}
+      {/* 5. Certified By */}
+      <CertifiedBySection />
+
+      {/* 6. Bottom Enquiry CTA */}
       <section className="py-16 md:py-24">
         <div className="section-container">
           <div className="rounded-3xl bg-surface-secondary border border-border/50 p-10 md:p-14 text-center max-w-4xl mx-auto">

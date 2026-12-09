@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Mail } from "lucide-react";
 import { CATEGORIES } from "@/data/products";
 import { SITE } from "@/data/site";
 
@@ -57,13 +58,27 @@ export function Footer() {
                 className="h-12 w-auto object-contain"
               />
             </div>
-            <p className="text-sm text-content-secondary leading-relaxed max-w-sm mb-6">
+            <p className="text-sm text-content-secondary leading-relaxed max-w-sm mb-5">
               Devamrut specialises in premium-quality jaggery powder, tea and
               coffee premixes, along with four specialised patented products.
               Combining traditional ingredients with modern manufacturing
               technology, we focus on delivering consistent quality, authentic
               taste and innovative food solutions.
             </p>
+            <div className="space-y-2 mb-6">
+              {SITE.emails.map((item) => (
+                <a
+                  key={item.address}
+                  href={item.href}
+                  className="flex items-center gap-2 text-sm text-content-secondary hover:text-accent-dark transition-colors duration-300 w-fit"
+                >
+                  <Mail className="w-4 h-4 shrink-0 text-accent-dark" />
+                  <span className="break-all sm:break-normal">
+                    {item.address}
+                  </span>
+                </a>
+              ))}
+            </div>
             <div className="flex items-center gap-3">
               {SOCIAL_LINKS.map((social) => (
                 <a

@@ -166,3 +166,21 @@ body {
     transform: translateX(-50%);
   }
 }
+
+.certified-marquee {
+  animation: marqueeScroll 28s linear infinite;
+  will-change: transform;
+}
+
+.certified-marquee-wrap:hover .certified-marquee {
+  animation-play-state: paused;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}

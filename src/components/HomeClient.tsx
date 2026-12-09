@@ -2,8 +2,9 @@
 
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ArrowRight, CheckCircle2, Gift, MessageCircle, Package } from "lucide-react";
+import { ArrowRight, CheckCircle2, Gift, MessageCircle } from "lucide-react";
 import { ProductCard } from "@/components/ProductCard";
+import { CertifiedBySection } from "@/components/sections/CertifiedBySection";
 import { ProcessSection } from "@/components/sections/ProcessSection";
 import { StorySection } from "@/components/sections/StorySection";
 import { TestimonialsSection } from "@/components/sections/TestimonialsSection";
@@ -63,8 +64,8 @@ const RANGE_ITEMS = [
   {
     title: "Combo Pack",
     slug: "combo-pack",
-    image: null as string | null,
-    description: "Value multi-pack premix & jaggery bundles — Coming Soon",
+    image: "/images/products/combo-coffee-250g.jpg",
+    description: "Cold & Hot Coffee + Lemon & Basundi Tea 250g dual combos",
   },
   {
     title: "Festive Gifting",
@@ -288,11 +289,7 @@ export function HomeClient() {
                       />
                     ) : (
                       <div className="flex flex-col items-center justify-center text-accent-dark gap-2">
-                        {item.slug === "combo-pack" ? (
-                          <Package className="w-10 h-10" />
-                        ) : (
-                          <Gift className="w-10 h-10" />
-                        )}
+                        <Gift className="w-10 h-10" />
                         <span className="rounded-full bg-surface-secondary px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider">
                           Coming Soon
                         </span>
@@ -474,7 +471,10 @@ export function HomeClient() {
       {/* 9. Process Section */}
       <ProcessSection />
 
-      {/* 10. Customer Reviews */}
+      {/* 10. Certified By */}
+      <CertifiedBySection />
+
+      {/* 11. Customer Reviews */}
       <TestimonialsSection />
 
       {/* 11. CTA Banner (cta-background.png) */}

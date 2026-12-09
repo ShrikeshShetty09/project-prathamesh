@@ -5,12 +5,12 @@ import { SITE, getWhatsAppEnquiryUrl } from "@/data/site";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Contact Devamrut directly — Phone (+91 95033 01177), WhatsApp Chat, Email (hello@devamrut.in), location, and business hours.",
+    "Contact Devamrut directly — Phone (+91 95033 01177), WhatsApp Chat, Email (customercare@devamrut.in & sales@devamrut.in), location, and business hours.",
 };
 
 export default function ContactPage() {
   return (
-    <div className="pt-24 pb-20 overflow-x-hidden">
+    <div className="pt-24 overflow-x-hidden">
       <section className="section-container">
         <div className="text-center max-w-2xl mx-auto mb-12 md:mb-16">
           <span className="text-label mb-3 block">Get In Touch</span>
@@ -58,8 +58,11 @@ export default function ContactPage() {
                   <p className="text-[11px] uppercase tracking-[0.14em] text-white/70">
                     Origin &amp; Brand
                   </p>
-                  <p className="text-sm font-medium text-white break-words">
-                    {SITE.legalName} • {SITE.origin}
+                  <p className="text-sm font-semibold text-white break-words">
+                    {SITE.legalName}
+                  </p>
+                  <p className="mt-1 text-xs sm:text-sm font-medium text-white/90 leading-relaxed break-words">
+                    {SITE.address}
                   </p>
                 </div>
               </div>
@@ -102,27 +105,43 @@ export default function ContactPage() {
               </span>
             </a>
 
-            <a
-              href={SITE.emailHref}
-              className="group flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 rounded-[22px] sm:rounded-[24px] border border-border/80 bg-surface-elevated p-5 sm:p-6 md:p-7 shadow-xs transition-all duration-300 hover:border-accent hover:shadow-md"
-            >
-              <div className="flex items-center gap-3.5 sm:gap-4 min-w-0">
-                <span className="flex h-11 w-11 sm:h-12 sm:w-12 shrink-0 items-center justify-center rounded-2xl bg-surface-secondary text-accent-dark transition-transform duration-300 group-hover:scale-105">
+            <div className="rounded-[22px] sm:rounded-[24px] border border-border/80 bg-surface-elevated p-5 sm:p-6 md:p-7 shadow-xs transition-all duration-300 hover:border-accent hover:shadow-md">
+              <div className="flex items-center gap-3.5 sm:gap-4 mb-4">
+                <span className="flex h-11 w-11 sm:h-12 sm:w-12 shrink-0 items-center justify-center rounded-2xl bg-surface-secondary text-accent-dark">
                   <Mail className="w-5 h-5" />
                 </span>
-                <div className="min-w-0 flex-1">
+                <div>
                   <p className="text-xs font-semibold uppercase tracking-wider text-content-tertiary">
                     Email Us
                   </p>
-                  <p className="mt-0.5 text-base sm:text-lg font-bold text-content break-all sm:break-normal sm:truncate">
-                    {SITE.email}
+                  <p className="text-xs text-content-secondary">
+                    Reach our customer care or sales team directly
                   </p>
                 </div>
               </div>
-              <span className="self-start sm:self-auto shrink-0 rounded-full border border-border-secondary px-4 py-2 text-xs font-semibold text-content group-hover:bg-surface-secondary">
-                Send Email →
-              </span>
-            </a>
+
+              <div className="space-y-2.5 border-t border-border/50 pt-4">
+                {SITE.emails.map((item) => (
+                  <a
+                    key={item.address}
+                    href={item.href}
+                    className="group flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 rounded-xl border border-border/60 bg-surface px-4 py-3 transition-all hover:border-accent hover:bg-surface-secondary/50"
+                  >
+                    <div className="min-w-0">
+                      <span className="block text-[10px] font-bold uppercase tracking-wider text-content-tertiary">
+                        {item.label}
+                      </span>
+                      <span className="block text-sm sm:text-base font-bold text-content break-all sm:break-normal group-hover:text-accent-dark transition-colors">
+                        {item.address}
+                      </span>
+                    </div>
+                    <span className="self-start sm:self-auto shrink-0 rounded-full border border-border-secondary bg-surface-elevated px-3.5 py-1.5 text-xs font-semibold text-content group-hover:bg-surface-secondary">
+                      Send Email →
+                    </span>
+                  </a>
+                ))}
+              </div>
+            </div>
 
             <a
               href={getWhatsAppEnquiryUrl()}
@@ -155,6 +174,18 @@ export default function ContactPage() {
             </a>
           </div>
         </div>
+      </section>
+
+      {/* Full-Width Map View Above Footer */}
+      <section className="mt-16 md:mt-20 w-full border-t border-border/50 bg-surface-secondary/40">
+        <iframe
+          src={SITE.mapEmbedUrl}
+          title="Devamrut Office Location — Hadapsar, Pune"
+          loading="lazy"
+          referrerPolicy="no-referrer-when-downgrade"
+          allowFullScreen
+          className="w-full h-[360px] sm:h-[420px] md:h-[480px] block border-0"
+        />
       </section>
     </div>
   );
