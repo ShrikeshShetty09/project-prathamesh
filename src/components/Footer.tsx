@@ -225,6 +225,18 @@ export function Footer() {
               </Link>
             </div>
           </div>
+          <p className="mt-4 pt-3 border-t border-border/20 text-center text-xs text-content-tertiary">
+            Developed by{" "}
+            <a
+              href="https://www.shridevfreelance.online/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-accent-dark hover:underline transition-colors"
+            >
+              Shridev Freelance
+            </a>{" "}
+            in Collaboration with Digital Nexa.
+          </p>
         </div>
       </div>
     </footer>
